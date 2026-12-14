@@ -5,7 +5,7 @@ function Footer() {
         <div className="site-footer__main">
           <div className="site-footer__brand">
             <a href="#inicio" className="site-footer__logo">
-              <img src="public/png/Logofooter.png" alt="Picto Multimedia" />
+              <img src="public/png/LogoFooter.png" alt="Picto Multimedia" />
             </a>
 
             <p>
