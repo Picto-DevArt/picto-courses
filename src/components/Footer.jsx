@@ -1,19 +1,16 @@
-
 function Footer() {
   return (
     <footer className="site-footer">
       <div className="site-footer__container">
-
         <div className="site-footer__main">
           <div className="site-footer__brand">
             <a href="#inicio" className="site-footer__logo">
-              PICTO
-              <span>MULTIMEDIA</span>
+              <img src="public/png/Logofooter.png" alt="Picto Multimedia" />
             </a>
 
             <p>
-              Diseño, creatividad y tecnología para transformar
-              ideas en experiencias digitales.
+              Diseño, creatividad y tecnología para transformar ideas en
+              experiencias digitales.
             </p>
           </div>
 
@@ -51,12 +48,11 @@ function Footer() {
 
         <div className="site-footer__bottom">
           <p>
-            © {new Date().getFullYear()} Picto Multimedia.
-            Todos los derechos reservados.
+            © {new Date().getFullYear()} Picto Multimedia. Todos los derechos
+            reservados.
           </p>
           <span>Creatividad que conecta ideas.</span>
         </div>
-
       </div>
     </footer>
   );

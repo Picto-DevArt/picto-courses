@@ -1192,20 +1192,15 @@ button {
 
 .site-footer__logo {
   display: inline-flex;
-  flex-direction: column;
-  font-size: 34px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  line-height: 0.9;
+  align-items: center;
 }
 
-.site-footer__logo span {
-  margin-top: 7px;
-  font-size: 10px;
-  font-weight: 400;
-  letter-spacing: 5px;
+.site-footer__logo img {
+  display: block;
+  width: 75px;
+  height: auto;
+  object-fit: contain;
 }
-
 .site-footer__brand p {
   max-width: 300px;
   margin: 22px 0 0;
