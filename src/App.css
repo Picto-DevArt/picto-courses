@@ -1162,3 +1162,123 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
+/* =====================================
+   FOOTER PICTO MULTIMEDIA
+===================================== */
+
+.site-footer {
+  width: 100%;
+  background: #171323;
+  color: #ffffff;
+  padding: 65px var(--page-pad) 22px;
+}
+
+.site-footer__container {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+}
+
+.site-footer__main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 55px;
+  padding-bottom: 48px;
+}
+
+.site-footer__brand {
+  max-width: 340px;
+}
+
+.site-footer__logo {
+  display: inline-flex;
+  flex-direction: column;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 0.9;
+}
+
+.site-footer__logo span {
+  margin-top: 7px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+
+.site-footer__brand p {
+  max-width: 300px;
+  margin: 22px 0 0;
+  color: rgba(255,255,255,.65);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.site-footer__column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.site-footer__column h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.site-footer__column a,
+.site-footer__pending {
+  color: rgba(255,255,255,.65);
+  font-size: 13px;
+  transition: color 200ms ease;
+}
+
+.site-footer__column a:hover {
+  color: #e58ac0;
+}
+
+.site-footer__pending {
+  opacity: .55;
+}
+
+.site-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255,255,255,.13);
+}
+
+.site-footer__bottom p,
+.site-footer__bottom span {
+  margin: 0;
+  color: rgba(255,255,255,.48);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE FOOTER */
+
+@media (max-width: 650px) {
+  .site-footer {
+    padding: 48px 22px 22px;
+  }
+
+  .site-footer__main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+    padding-bottom: 35px;
+  }
+
+  .site-footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}

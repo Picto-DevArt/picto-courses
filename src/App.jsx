@@ -7,6 +7,7 @@ import CourseCarousel from "./components/CourseCarousel";
 import CourseModal from "./components/CourseModal";
 import Intro from "./components/Intro";
 import LandingContact from "./components/LandingContact";
+import Footer from "./components/Footer";
 
 import { courses, FORM_EMAIL } from "./data/courses";
 
@@ -24,15 +25,23 @@ function App() {
       <Header />
 
       <main>
-        <Intro />
+        <div id="inicio">
+          <Intro />
+        </div>
 
-        <CourseCarousel
-          courses={courses}
-          onOpenCourse={setSelectedCourse}
-        />
+        <div id="cursos">
+          <CourseCarousel
+            courses={courses}
+            onOpenCourse={setSelectedCourse}
+          />
+        </div>
 
-        <LandingContact formEmail={FORM_EMAIL} />
+        <div id="contacto">
+          <LandingContact formEmail={FORM_EMAIL} />
+        </div>
       </main>
+
+      <Footer />
 
       {selectedCourse && (
         <CourseModal
