@@ -5,7 +5,16 @@ function Footer() {
         <div className="site-footer__main">
           <div className="site-footer__brand">
             <a href="#inicio" className="site-footer__logo">
-              <img src="public/png/LogoFooter.png" alt="Picto Multimedia" />
+              <div className="site-footer__logo">
+                <img
+                  src="/png/LogoFooter.png"
+                  alt="Picto Multimedia"
+                  onError={(e) =>
+                    console.log("Error cargando logo:", e.currentTarget.src)
+                  }
+                  onLoad={() => console.log("Logo cargado correctamente")}
+                />
+              </div>
             </a>
 
             <p>
